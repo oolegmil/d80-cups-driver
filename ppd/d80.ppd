@@ -1,0 +1,89 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.3"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "D80.PPD"
+
+*Manufacturer: "Generic"
+*ModelName: "D80"
+*NickName: "D80 Roll & Sheet"
+*ShortNickName: "D80"
+*Product: "(D80)"
+*PSVersion: "(3010.000) 0"
+
+*cupsVersion: 2.0
+*cupsManualCopies: True
+*cupsModelNumber: 1
+*cupsFilter: "application/pdf 0 d80-filter"
+
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*Throughput: "1"
+
+*OpenUI *D80Mode/Print Mode: PickOne
+*OrderDependency: 20 AnySetup *D80Mode
+*DefaultD80Mode: Raster
+
+*D80Mode Raster/Raster (Balanced): ""
+*D80Mode Text/Text (Sharp): ""
+*D80Mode Photo/Photo (Halftone): ""
+*D80Mode Intelligent/Intelligent (Text + Images): ""
+
+*CloseUI: *D80Mode
+
+
+*OpenUI *Resolution/Resolution: PickOne
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]>>setpagedevice"
+*CloseUI: *Resolution
+
+
+*OpenUI *PageSize/Paper Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: A4
+
+*PageSize A4/A4 Sheet: "<</PageSize[595.28 841.89]>>setpagedevice"
+
+*PageSize Roll57mm/57mm Roll: "<</PageSize[1417.32 161.57]>>setpagedevice"
+*PageSize Roll80mm/80mm Roll: "<</PageSize[1417.32 226.77]>>setpagedevice"
+*PageSize Roll110mm/110mm Roll: "<</PageSize[1417.32 311.81]>>setpagedevice"
+*PageSize RollA4/A4 Width Roll: "<</PageSize[1417.32 595.28]>>setpagedevice"
+
+*CloseUI: *PageSize
+
+
+*OpenUI *PageRegion/Page Region: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: A4
+
+*PageRegion A4/A4 Sheet: "<</PageSize[595.28 841.89]>>setpagedevice"
+
+*PageRegion Roll57mm/57mm Roll: "<</PageSize[1417.32 161.57]>>setpagedevice"
+*PageRegion Roll80mm/80mm Roll: "<</PageSize[1417.32 226.77]>>setpagedevice"
+*PageRegion Roll110mm/110mm Roll: "<</PageSize[1417.32 311.81]>>setpagedevice"
+*PageRegion RollA4/A4 Width Roll: "<</PageSize[1417.32 595.28]>>setpagedevice"
+
+*CloseUI: *PageRegion
+
+
+*DefaultImageableArea: A4
+*ImageableArea A4: "0 0 595.28 841.89"
+*ImageableArea Roll57mm: "0 0 1417.32 161.57"
+*ImageableArea Roll80mm: "0 0 1417.32 226.77"
+*ImageableArea Roll110mm: "0 0 1417.32 311.81"
+*ImageableArea RollA4: "0 0 1417.32 595.28"
+
+
+*DefaultPaperDimension: A4
+*PaperDimension A4: "595.28 841.89"
+*PaperDimension Roll57mm: "1417.32 161.57"
+*PaperDimension Roll80mm: "1417.32 226.77"
+*PaperDimension Roll110mm: "1417.32 311.81"
+*PaperDimension RollA4: "1417.32 595.28"
+
+
+*DefaultFont: Courier
+*Font Courier: Standard "(001.004S)" Standard ROM
+
+*End
