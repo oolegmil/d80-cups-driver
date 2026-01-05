@@ -22,6 +22,21 @@ The project is designed to provide:
 
 This driver is suitable for both desktop users and system administrators.
 
+## 🖨️ Compatible / Rebranded Models
+
+This driver targets the common **D80** (Letter/A4) portable thermal printer family, sold under multiple brands.
+
+### Confirmed (vendor pages / docs)
+- **LuckJingle D80** (Letter/A4 Thermal Printer) :contentReference[oaicite:2]{index=2}
+- **ByteCintia D80** :contentReference[oaicite:3]{index=3}
+
+### Reported / Unverified (community)
+- **ORICO D80**
+
+If you have a D80-labeled printer and it uses the **“Luck Jingle”** mobile app,
+there is a good chance it is compatible — please open an issue with your USB IDs
+and a test print result. :contentReference[oaicite:4]{index=4}
+
 ---
 
 ## 📦 Project Structure
